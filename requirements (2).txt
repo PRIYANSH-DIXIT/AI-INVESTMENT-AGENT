@@ -1,0 +1,5 @@
+yfinance
+streamlit
+agno
+plotly
+google-genai
